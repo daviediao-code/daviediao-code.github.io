@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AstraCore Studio — 100% Offline, No-Subscription Android Apps</title>
+  <meta name="description" content="Privacy-first, 100% offline Android utility apps with zero ads and honest one-time lifetime unlocks: ShiftPay, Home Inventory Vault, Garage Ledger, DoseLedger, Backup Power Planner, Document Studio, and Tomato Focus." />
+  <meta name="keywords" content="offline android apps, no subscription android apps, Sortly offline alternative, Carfax Car Care offline alternative, Medisafe offline alternative, shift pay calculator android, backup power calculator, offline pdf editor" />
+  <meta property="og:title" content="AstraCore Studio — Offline, Zero-Ad, One-Time-Purchase Android Apps" />
+  <meta property="og:description" content="Built for people tired of bloated subscriptions and data tracking. 100% on-device Android utilities." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://daviediao-code.github.io/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "AstraCore Studio",
+    "url": "https://daviediao-code.github.io/",
+    "email": "daviediao@gmail.com",
+    "sameAs": [
+      "https://play.google.com/store/apps/details?id=com.davie.shiftpay",
+      "https://play.google.com/store/apps/details?id=com.homeinventoryvault.app",
+      "https://play.google.com/store/apps/details?id=com.garageledger.app",
+      "https://play.google.com/store/apps/details?id=com.astracore.doseledger",
+      "https://play.google.com/store/apps/details?id=com.astracore.backuppowerplanner",
+      "https://play.google.com/store/apps/details?id=com.documentstudio.pdfoffice",
+      "https://play.google.com/store/apps/details?id=com.tomatofocus.app"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --primary: #1668f3;
+      --primary-soft: #ebf3ff;
+      --green: #059669;
+      --green-soft: #ecfdf5;
+      --border: #e5ecf6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0b132b 0%, #163268 60%, #1668f3 100%);
+      color: #fff;
+      padding: 64px 20px 56px;
+      text-align: center;
+    }
+    header .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.24);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    header h1 {
+      margin: 0 auto 12px;
+      font-size: clamp(28px, 5vw, 44px);
+      max-width: 780px;
+      letter-spacing: -0.02em;
+    }
+    header p {
+      margin: 0 auto;
+      max-width: 640px;
+      color: rgba(255,255,255,0.88);
+      font-size: 17px;
+    }
+    main {
+      max-width: 1080px;
+      margin: -28px auto 64px;
+      padding: 0 20px;
+    }
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+    .pillar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      box-shadow: 0 4px 16px rgba(15,23,42,0.04);
+    }
+    .pillar strong { display: block; font-size: 15px; margin-bottom: 4px; }
+    .pillar span { font-size: 13px; color: var(--muted); }
+    h2 {
+      font-size: 24px;
+      margin: 0 0 18px;
+      letter-spacing: -0.01em;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 2px 10px rgba(15,23,42,0.03);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+    .tag.new {
+      background: var(--green-soft);
+      color: var(--green);
+    }
+    .card h3 { margin: 0 0 6px; font-size: 19px; }
+    .alt { font-size: 12px; color: var(--green); font-weight: 600; margin-bottom: 10px; }
+    .card p { margin: 0 0 18px; font-size: 14px; color: var(--muted); }
+    .cta {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 11px 16px;
+      border-radius: 12px;
+    }
+    .cta:hover { background: #1055cf; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 24px 20px 48px;
+    }
+    footer a { color: var(--primary); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">AstraCore Studio · Android Indie Apps</div>
+    <h1>100% Offline Android Utilities. Zero Ads. No Subscriptions.</h1>
+    <p>Focused, fast, privacy-first tools built for real daily workflows — pay once to own forever, with all your data staying strictly on your device.</p>
+  </header>
+
+  <main>
+    <section class="pillars">
+      <div class="pillar">
+        <strong>100% Offline &amp; Local-First</strong>
+        <span>No mandatory accounts, no cloud lock-in, works on airplanes and basements.</span>
+      </div>
+      <div class="pillar">
+        <strong>Zero Ads &amp; Zero Trackers</strong>
+        <span>Clean distraction-free interfaces with no ad SDKs or data selling.</span>
+      </div>
+      <div class="pillar">
+        <strong>Honest One-Time Unlock</strong>
+        <span>Generous free core features with an optional single lifetime purchase.</span>
+      </div>
+    </section>
+
+    <h2>Live on Google Play</h2>
+    <section class="grid">
+      <article class="card">
+        <div>
+          <span class="tag new">Newly Launched · Finance &amp; Work</span>
+          <h3>ShiftPay: Shift &amp; Salary</h3>
+          <div class="alt">Offline alternative to Supershift &amp; HoursTracker</div>
+          <p>Track rotating shifts, night differentials, weekend multipliers, and overtime pay with instant paycheck estimates and local PDF/CSV export.</p>
+        </div>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.davie.shiftpay" target="_blank" rel="noopener">Get on Google Play →</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="tag new">Newly Launched · Preparedness &amp; Solar</span>
+          <h3>Backup Power Planner</h3>
+          <div class="alt">Offline generator, solar &amp; power station runtime planner</div>
+          <p>Calculate outage loads, battery bank / portable power station runtime, and essential appliance watt budgets completely offline during blackouts.</p>
+        </div>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.astracore.backuppowerplanner" target="_blank" rel="noopener">Get on Google Play →</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="tag">Home &amp; Insurance</span>
+          <h3>Home Inventory Vault</h3>
+          <div class="alt">Offline alternative to Sortly &amp; Encircle</div>
+          <p>Catalog rooms, serial numbers, receipts, warranty dates, and photos for home insurance claims and moving — stored 100% privately on your phone.</p>
+        </div>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.homeinventoryvault.app" target="_blank" rel="noopener">Get on Google Play →</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="tag">Auto &amp; Maintenance</span>
+          <h3>Garage Ledger: Car Care</h3>
+          <div class="alt">Offline alternative to Carfax Car Care &amp; Drivvo</div>
+          <p>Log oil changes, tire rotations, repairs, fuel fill-ups, and maintenance intervals across multiple vehicles with zero account required.</p>
+        </div>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.garageledger.app" target="_blank" rel="noopener">Get on Google Play →</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="tag">Health &amp; Medication</span>
+          <h3>DoseLedger: Pill Reminder</h3>
+          <div class="alt">Private offline alternative to Medisafe</div>
+          <p>Simple, private medication schedule tracker, dose history log, and refill reminders that never upload sensitive health history to cloud servers.</p>
+        </div>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.astracore.doseledger" target="_blank" rel="noopener">Get on Google Play →</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="tag">Productivity &amp; PDF</span>
+          <h3>Document Studio – PDF &amp; Office</h3>
+          <div class="alt">Offline PDF viewer, merger &amp; document toolbox</div>
+          <p>Read, merge, split, convert, and manage PDF and office documents directly on-device without uploading private files to online converters.</p>
+        </div>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.documentstudio.pdfoffice" target="_blank" rel="noopener">Get on Google Play →</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="tag">Focus &amp; Study</span>
+          <h3>Tomato Focus</h3>
+          <div class="alt">Minimalist offline Pomodoro focus timer</div>
+          <p>Distraction-free Pomodoro focus sessions, deep-work statistics, and gentle breaks designed for students and remote workers.</p>
+        </div>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.tomatofocus.app" target="_blank" rel="noopener">Get on Google Play →</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="tag">Everyday Utility</span>
+          <h3>CleanPrice &amp; PawStory</h3>
+          <div class="alt">Unit price tracker &amp; pet care memory journal</div>
+          <p>Compare grocery unit prices instantly offline with CleanPrice, or preserve pet health logs and photo milestones privately with PawStory.</p>
+        </div>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.cleanprice.tracker" target="_blank" rel="noopener">Explore CleanPrice →</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 AstraCore Studio · Contact &amp; Support: <a href="mailto:daviediao@gmail.com">daviediao@gmail.com</a></p>
+  </footer>
+</body>
+</html>
